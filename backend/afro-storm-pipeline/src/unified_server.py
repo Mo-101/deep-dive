@@ -11,7 +11,7 @@ Data Sources:
 6. WHO AFRO (disease surveillance)
 7. MoStar Grid (AI consciousness)
 
-Author: MoStar Industries | African Flame Initiative
+Author: MoStar Intelligent Systems | African Flame Initiative
 """
 
 from fastapi import FastAPI, HTTPException, BackgroundTasks

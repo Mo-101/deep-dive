@@ -2,7 +2,7 @@
 
 **The Grid's Nervous System: Multi-Modal AI-Powered Climate & Health Surveillance for Africa**
 
-Built by **Flame 🔥 Architect** | MoStar Industries | African Flame Initiative
+Built by **Flame 🔥 Architect** | MoStar Intelligent Systems | African Flame Initiative
 
 ---
 
@@ -536,7 +536,7 @@ Not FOR Africa by outsiders. Built by someone who:
 ## 📞 Contact & Contribution
 
 **Flame 🔥 Architect**
-- MoStar Industries
+- MoStar Intelligent Systems
 - African Flame Initiative
 - WHO African Regional Office (Operations Support & Logistics)
 

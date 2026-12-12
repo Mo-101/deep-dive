@@ -125,7 +125,7 @@ If this were a real alert, you would have received this warning
 
 Actual outcome: {deaths:,} deaths. This was preventable with early warning.
 
-System Developer: MoStar Industries | African Flame Initiative
+System Developer: MoStar Intelligent Systems | African Flame Initiative
 """.format(
         lead_time=alert_data['lead_time'],
         deaths=alert_data.get('actual_outcome', {}).get('deaths', 0)
@@ -383,7 +383,7 @@ AFRO Storm Early Warning System | Continental Coverage | Saving Lives Through Da
         
         <div class="footer">
             DO NOT REPLY to this email.<br>
-            AFRO Storm Early Warning System | MoStar Industries<br>
+            AFRO Storm Early Warning System | MoStar Intelligent Systems<br>
             <small>Alert ID: {alert_data.get('event_id', 'N/A')} | Generated: {datetime.utcnow().isoformat()}</small>
         </div>
     </div>
